@@ -8,6 +8,8 @@
 
 纯AI Vibe出来的[扫雷Rush](https://github.com/axpokl/MineSweeperTetris)致敬作。支持原版谢谢喵
 
+原版游戏的最大特点是纯古法编程和复古体验！
+
 ---
 
 本项目是受 Steam 免费游戏《扫雷Rush》玩法启发的独立致敬作品，
